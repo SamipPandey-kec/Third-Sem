@@ -1,0 +1,10 @@
+
+# General compiled outputs & object files
+*.out
+*.exe
+*.o
+*.obj
+
+# Python cache
+__pycache__/
+*.pyc
